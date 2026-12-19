@@ -1,64 +1,111 @@
 {
-    "nota": "Esqueleto preparado em 2026-12-17. URLs e assinaturas entram na publica\u00e7\u00e3o; hashes e tamanhos s\u00e3o os dos arquivos testados na 0.4 (app-0.3/build/assets).",
-    "pacotes": [
+  "nota": "Manifesto v1 dos pacotes de modelos do Karaoke Studio AI. Modelos em português e inglês: Hugging Face Haworthya/Karaoke-studio-ai-models (commit fixado bdc8b84275353982d45252942bc4536e6cdeda5c). O GitHub Haworthya/Karaoke-studio-ai-models espelha apenas este manifesto (sem espelho dos arquivos de modelo: o conector disponível não cria release nem sobe binários grandes). Separação UVR baixa direto da fonte oficial do projeto (TRvlvr/model_repo), sem redistribuição; pesos e grafo provados idênticos aos da 0.4 (diferença só em metadados). Inglês reconvertido das fontes Apache-2.0 com equivalência provada; quem vem da 0.4 mantém os arquivos já instalados (legado aceito, sem baixar de novo). Gerado por tools-gerar-manifesto.py a partir de manifesto-modelos-config.json; não editar à mão.",
+  "pacotes": [
+    {
+      "arquivos": [
         {
-            "arquivos": [
-                {
-                    "bytes": 29704738,
-                    "nome": "UVR_MDXNET_9482.onnx",
-                    "sha256": "9d78f8566fa8198065214ab628be1de966a500c57786695aa4b13e2b27a7727d"
-                },
-                {
-                    "bytes": 66762795,
-                    "nome": "UVR-MDX-NET-Voc_FT.onnx",
-                    "sha256": "e411182ce2c53541fefdcc99a8f46f2fe03978eb22038b9497c1d9d95a00fad4"
-                }
-            ],
-            "id": "comum",
-            "versao": 1
+          "bytes": 29704436,
+          "legado": {
+            "bytes": 29704738,
+            "sha256": "9d78f8566fa8198065214ab628be1de966a500c57786695aa4b13e2b27a7727d"
+          },
+          "nome": "UVR_MDXNET_9482.onnx",
+          "sha256": "f4f365207c56deb115bceedff3ad8fe98a751c745f9e370cecec6226b8b47184",
+          "urls": [
+            "https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/UVR_MDXNET_9482.onnx"
+          ]
         },
         {
-            "arquivos": [
-                {
-                    "bytes": 196597292,
-                    "nome": "model_q4f16.onnx",
-                    "sha256": "c56d5ca7d72beb49c6bdf67c8b87be2cf993ca21c7506ab158ad5291a9a5e207"
-                }
-            ],
-            "id": "pt",
-            "versao": 1
-        },
-        {
-            "arquivos": [
-                {
-                    "bytes": 95286046,
-                    "nome": "ctc-en-960h.onnx",
-                    "sha256": "cd5040c147381580ed73258143dd8e0c28e800a09e74ee42ee2b3e8cb4d760a3"
-                },
-                {
-                    "bytes": 190085487,
-                    "nome": "ggml-small-q5_1.bin",
-                    "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
-                },
-                {
-                    "bytes": 52899742,
-                    "nome": "opus-encoder.onnx",
-                    "sha256": "b4ddfd9338ba3d7c6b9c2d1410ed94fb7e06741226918cef6148031101bbd019"
-                },
-                {
-                    "bytes": 60212804,
-                    "nome": "opus-decoder.onnx",
-                    "sha256": "b5f6d442da7fa69f9d500df90373d2fdca4f799c43696b41888353b5c3c8eb13"
-                },
-                {
-                    "bytes": 1732685,
-                    "nome": "opus-tokenizer.tsv",
-                    "sha256": "0194a6e36967ee1f97db74d79f303adfe8104e5b745722a9215332f2f1b97279"
-                }
-            ],
-            "id": "en",
-            "versao": 1
+          "bytes": 66762490,
+          "legado": {
+            "bytes": 66762795,
+            "sha256": "e411182ce2c53541fefdcc99a8f46f2fe03978eb22038b9497c1d9d95a00fad4"
+          },
+          "nome": "UVR-MDX-NET-Voc_FT.onnx",
+          "sha256": "534b2070fcc7df514b13ef660dc8cbb328679c2374d04354a5c42bb14ecce111",
+          "urls": [
+            "https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/UVR-MDX-NET-Voc_FT.onnx"
+          ]
         }
-    ],
-    "pacotesVersao": 1
+      ],
+      "credito": "UVR MDX-Net — Ultimate Vocal Remover (arquitetura MDX-Net da KUIELab); pesos baixados direto da fonte oficial do projeto, sem redistribuição.",
+      "id": "comum",
+      "versao": 1
+    },
+    {
+      "arquivos": [
+        {
+          "bytes": 196597292,
+          "nome": "model_q4f16.onnx",
+          "sha256": "c56d5ca7d72beb49c6bdf67c8b87be2cf993ca21c7506ab158ad5291a9a5e207",
+          "urls": [
+            "https://huggingface.co/Haworthya/Karaoke-studio-ai-models/resolve/bdc8b84275353982d45252942bc4536e6cdeda5c/modelos/v1/model_q4f16.onnx"
+          ]
+        }
+      ],
+      "credito": "wav2vec2 XLSR-53 português de jonatasgrosman (Apache-2.0), conversão ONNX q4f16 nossa.",
+      "id": "pt",
+      "versao": 1
+    },
+    {
+      "arquivos": [
+        {
+          "bytes": 95300651,
+          "legado": {
+            "bytes": 95286046,
+            "sha256": "cd5040c147381580ed73258143dd8e0c28e800a09e74ee42ee2b3e8cb4d760a3"
+          },
+          "nome": "ctc-en-960h.onnx",
+          "sha256": "c7542115726f0ae5b1fc1fe4610b31088679f8c9b0a102699a7b64fcc3408f94",
+          "urls": [
+            "https://huggingface.co/Haworthya/Karaoke-studio-ai-models/resolve/bdc8b84275353982d45252942bc4536e6cdeda5c/modelos/v1/ctc-en-960h.onnx"
+          ]
+        },
+        {
+          "bytes": 190085487,
+          "nome": "ggml-small-q5_1.bin",
+          "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb",
+          "urls": [
+            "https://huggingface.co/Haworthya/Karaoke-studio-ai-models/resolve/bdc8b84275353982d45252942bc4536e6cdeda5c/modelos/v1/ggml-small-q5_1.bin"
+          ]
+        },
+        {
+          "bytes": 52899861,
+          "legado": {
+            "bytes": 52899742,
+            "sha256": "b4ddfd9338ba3d7c6b9c2d1410ed94fb7e06741226918cef6148031101bbd019"
+          },
+          "nome": "opus-encoder.onnx",
+          "sha256": "d2c026a076cfa83695373b726401fba8cdadba0491ba4ac30168c73d6b88a411",
+          "urls": [
+            "https://huggingface.co/Haworthya/Karaoke-studio-ai-models/resolve/bdc8b84275353982d45252942bc4536e6cdeda5c/modelos/v1/opus-encoder.onnx"
+          ]
+        },
+        {
+          "bytes": 60007603,
+          "legado": {
+            "bytes": 60212804,
+            "sha256": "b5f6d442da7fa69f9d500df90373d2fdca4f799c43696b41888353b5c3c8eb13"
+          },
+          "nome": "opus-decoder.onnx",
+          "sha256": "6bec38e86eeace8f0257b91b06386b45409e408e3ec5e2c2b11ed1a8e94d0197",
+          "urls": [
+            "https://huggingface.co/Haworthya/Karaoke-studio-ai-models/resolve/bdc8b84275353982d45252942bc4536e6cdeda5c/modelos/v1/opus-decoder.onnx"
+          ]
+        },
+        {
+          "bytes": 1732685,
+          "nome": "opus-tokenizer.tsv",
+          "sha256": "0194a6e36967ee1f97db74d79f303adfe8104e5b745722a9215332f2f1b97279",
+          "urls": [
+            "https://huggingface.co/Haworthya/Karaoke-studio-ai-models/resolve/bdc8b84275353982d45252942bc4536e6cdeda5c/modelos/v1/opus-tokenizer.tsv"
+          ]
+        }
+      ],
+      "credito": "wav2vec2-base-960h da Meta (Apache-2.0), Whisper da OpenAI/whisper.cpp (MIT) e OPUS-MT da Helsinki-NLP (Apache-2.0).",
+      "id": "en",
+      "versao": 1
+    }
+  ],
+  "pacotesVersao": 1
 }

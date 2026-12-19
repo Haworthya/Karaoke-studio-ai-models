@@ -1,0 +1,64 @@
+{
+    "nota": "Esqueleto preparado em 2026-12-17. URLs e assinaturas entram na publica\u00e7\u00e3o; hashes e tamanhos s\u00e3o os dos arquivos testados na 0.4 (app-0.3/build/assets).",
+    "pacotes": [
+        {
+            "arquivos": [
+                {
+                    "bytes": 29704738,
+                    "nome": "UVR_MDXNET_9482.onnx",
+                    "sha256": "9d78f8566fa8198065214ab628be1de966a500c57786695aa4b13e2b27a7727d"
+                },
+                {
+                    "bytes": 66762795,
+                    "nome": "UVR-MDX-NET-Voc_FT.onnx",
+                    "sha256": "e411182ce2c53541fefdcc99a8f46f2fe03978eb22038b9497c1d9d95a00fad4"
+                }
+            ],
+            "id": "comum",
+            "versao": 1
+        },
+        {
+            "arquivos": [
+                {
+                    "bytes": 196597292,
+                    "nome": "model_q4f16.onnx",
+                    "sha256": "c56d5ca7d72beb49c6bdf67c8b87be2cf993ca21c7506ab158ad5291a9a5e207"
+                }
+            ],
+            "id": "pt",
+            "versao": 1
+        },
+        {
+            "arquivos": [
+                {
+                    "bytes": 95286046,
+                    "nome": "ctc-en-960h.onnx",
+                    "sha256": "cd5040c147381580ed73258143dd8e0c28e800a09e74ee42ee2b3e8cb4d760a3"
+                },
+                {
+                    "bytes": 190085487,
+                    "nome": "ggml-small-q5_1.bin",
+                    "sha256": "ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb"
+                },
+                {
+                    "bytes": 52899742,
+                    "nome": "opus-encoder.onnx",
+                    "sha256": "b4ddfd9338ba3d7c6b9c2d1410ed94fb7e06741226918cef6148031101bbd019"
+                },
+                {
+                    "bytes": 60212804,
+                    "nome": "opus-decoder.onnx",
+                    "sha256": "b5f6d442da7fa69f9d500df90373d2fdca4f799c43696b41888353b5c3c8eb13"
+                },
+                {
+                    "bytes": 1732685,
+                    "nome": "opus-tokenizer.tsv",
+                    "sha256": "0194a6e36967ee1f97db74d79f303adfe8104e5b745722a9215332f2f1b97279"
+                }
+            ],
+            "id": "en",
+            "versao": 1
+        }
+    ],
+    "pacotesVersao": 1
+}

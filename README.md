@@ -1,5 +1,7 @@
 # Karaoke Studio AI — pacotes de modelos
 
+![Logo do Karaoke Studio AI](logo.svg)
+
 Repositório público dos pacotes de modelos de IA do aplicativo
 **Karaoke Studio AI** (Android). Os modelos são baixados pelo próprio
 aplicativo, por idioma, para o instalador ficar pequeno (~15 MB).
